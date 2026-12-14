@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.handle_all_urls","delegate_permission/common.get_login_creds"],"target":{"namespace":"android_app","package_name":"com.castles.jcn.softpos.dev","sha256_cert_fingerprints":["0E:AE:BE:C8:97:AB:9A:FC:E8:88:C0:DD:0C:FE:BD:1E:3F:D9:D3:B6:D4:67:0D:07:42:DC:EE:E6:40:FB:91:0A"]}}]
